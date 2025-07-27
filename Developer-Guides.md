@@ -6,10 +6,9 @@
 
 Untuk system login akan ada beberapa input:
 
-- **Display Name**: Nama yang akan ditampilkan ke publik.
-- **Username**: Nama unik yang digunakan untuk login.
-- **Password**: Kata sandi untuk otentikasi.
+- **Name**: Nama yang akan ditampilkan.
 - **Email**: Digunakan untuk verifikasi akun dan notifikasi.
+- **Password**: Kata sandi untuk 
 
 Pengguna dapat melakukan aktivitas tanpa perlu verifikasi email. Namun, beberapa halaman atau fitur akan memerlukan akun yang telah terverifikasi.
 
